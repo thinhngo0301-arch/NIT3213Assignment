@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">NIT3213Assignment</string>
+
+    <string name="title">"Welcome to"\n"MyVU"</string>
+    <string name="email">Username</string>
+    <string name="password">Password</string>
+    <string name="button">Log in</string>
+
+    <string name="dashboard">Dashboard</string>
+    <string name="item">item</string>
+    <string name="details">show details</string>
+    <string name="mission_progress">Mission progress is available</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
